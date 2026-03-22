@@ -51,4 +51,4 @@ End-to-end ML pipeline on 500,000+ recipes and 1.4M+ reviews from food.com; pred
 
 📍 Based in Tübingen · Available immediately · English C1 · German A2.2
 
-*Open to Data Analyst, Data Scientist, and BI roles in Germany — on-site, hybrid, or remote.*
+*Open to Data Analyst, Data Scientist, and BI roles in Germany - on-site, hybrid, or remote.*
