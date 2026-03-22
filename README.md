@@ -31,7 +31,7 @@ I'm an aspiring **Data Analyst with a Master's in Astro and Particle Physics** (
 
 > **Can we predict how well a recipe will be rated before anyone tastes it?**
 
-End-to-end ML pipeline on 500,000+ recipes and 1.4M+ reviews from food.com — predicting average recipe ratings using regression and neural networks.
+End-to-end ML pipeline on 500,000+ recipes and 1.4M+ reviews from food.com; predicting average recipe ratings using regression and neural networks.
 
 **Key contributions:**
 - 🔧 Merged and cleaned 3 datasets; engineered complexity features; applied quantile-based outlier removal
